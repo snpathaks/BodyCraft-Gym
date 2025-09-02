@@ -1,5 +1,5 @@
 
-# 💪 BODY CRAFT GYM
+# 💪 BODY CRAFT GYM  :
 
 **BodyCraft Gym** is a modern, responsive fitness website built using HTML and CSS. It showcases gym programs, pricing plans, class offerings, testimonials, and more in a clean, engaging layout. This project is part of open-source practice and frontend development learning.
 
@@ -117,3 +117,4 @@ This project is a part of GirlScript Summer of Code (GSSoC). We're glad to suppo
 📄 License This project is open source and available under the MIT License.
 
 ⭐ If you like this project, don’t forget to star the repo and contribute!
+
